@@ -1,4 +1,4 @@
-// index.js
+// index.html
 const express = require("express");
 const mongoose = require("mongoose");
 const bcrypt = require("bcrypt");
@@ -38,5 +38,6 @@ app.post("/login", async (req, res) => {
     res.status(401).send("ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง");
   }
 });
+
 
 app.listen(3000, () => console.log("Server running on port 3000"));
